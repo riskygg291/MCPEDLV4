@@ -1,0 +1,28 @@
+<!-- loading.html -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>MCPEDL V4 - Loading</title>
+  <style>
+    body {
+      margin:0; display:flex; justify-content:center; align-items:center;
+      height:100vh; background:linear-gradient(135deg,#ff00cc,#3333ff);
+      color:white; font-family:sans-serif;
+    }
+    .loader {
+      font-size:2em; animation: glow 1s infinite alternate;
+    }
+    @keyframes glow {
+      from { text-shadow:0 0 10px #fff; }
+      to { text-shadow:0 0 30px #ff0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="loader">🚀 Loading MCPEDL V4...</div>
+  <script>
+    setTimeout(()=>{ window.location.href="main.html"; },3000);
+  </script>
+</body>
+</html>

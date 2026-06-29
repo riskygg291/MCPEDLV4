@@ -1,0 +1,31 @@
+<!-- main.html -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>MCPEDL V4</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Firebase SDK -->
+  <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-auth.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-firestore.js"></script>
+</head>
+<body>
+  <header>
+    <h1>🌟 MCPEDL V4 - Addon Sharing</h1>
+    <button id="loginGoogle">Login dengan Google</button>
+    <div id="profile"></div>
+  </header>
+
+  <main>
+    <section id="addonForm">
+      <input type="text" id="addonName" placeholder="Nama Addon">
+      <button id="addAddon">+ Tambah Addon</button>
+    </section>
+
+    <section id="addonList"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

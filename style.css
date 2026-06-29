@@ -1,0 +1,21 @@
+/* style.css */
+body {
+  margin:0; font-family:Arial, sans-serif;
+  background:linear-gradient(135deg,#1f1c2c,#928dab);
+  color:white;
+}
+header {
+  background:#0008; padding:20px; text-align:center;
+}
+button {
+  background:#ff4081; border:none; padding:10px 20px;
+  color:white; cursor:pointer; border-radius:8px;
+}
+#addonList {
+  display:flex; flex-wrap:wrap; gap:20px; padding:20px;
+}
+.addon {
+  background:#222; padding:15px; border-radius:10px;
+  width:200px;
+}
+.addon a { color:#0ff; }
